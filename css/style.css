@@ -1,0 +1,13 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.Botao1{
+    background-color: black;
+    color: white;
+}
+.Botao2{
+    background-color: white;
+    color: black;
+}
